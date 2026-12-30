@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#25005e">
+<title>Letravox — Músicas que encantam!</title>
+<meta name="description" content="Pesquise músicas e artistas, encontre clipes no YouTube e descubra os Achadinhos da Shopita no Letravox.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header" id="inicio">
+  <a class="logo" href="#inicio"><span class="logo-play">▶</span><span class="logo-word">Letra<span>vox</span><small>Músicas que encantam!</small></span></a>
+  <nav aria-label="Navegação"><a class="active" href="#inicio">⌂<small>Início</small></a><a href="#musica">♫<small>Músicas</small></a><a href="#letra">★<small>Favoritas</small></a><a href="#achadinhos">♧<small>Achadinhos</small></a><a href="#rodape">⚙<small>Sobre</small></a></nav>
+</header>
+<main>
+  <form id="searchForm" class="search">
+    <span class="magnify">⌕</span><input id="query" type="search" placeholder="Digite o nome da música ou do cantor..." aria-label="Pesquisar música ou cantor" autocomplete="off">
+    <button type="submit">⌕ <span>Pesquisar</span></button>
+  </form>
+
+  <section id="achadinhos" class="shop">
+    <div class="shop-banner"><div class="bag">S</div><div><h1>Achadinhos da <em>Shopita</em></h1><p>Ofertas incríveis para você!</p></div><b class="ten">10 produtos</b></div>
+    <div class="products-wrap"><button class="arrow left" id="prev" aria-label="Anterior">‹</button><div class="products" id="products"></div><button class="arrow right" id="next" aria-label="Próximo">›</button></div>
+    <div class="shop-note">Confira preço, fotos e disponibilidade atualizados no anúncio da Shopee.</div>
+    <a class="store" href="https://collshp.com/rogeriop.silva149?view=storefront" target="_blank" rel="noopener sponsored"><strong>♧ &nbsp;Ver toda a minha loja na Shopee →</strong><small>Compre com segurança e aproveite as melhores ofertas!</small></a>
+  </section>
+
+  <section class="youtube section" id="musica">
+    <div class="section-title"><h2><span class="yt-icon">▶</span> YouTube</h2><a id="openYoutube" href="https://www.youtube.com/" target="_blank" rel="noopener">▶ &nbsp;Assistir no YouTube</a></div>
+    <div class="video" id="video"><div class="video-empty"><div class="big-play">▶</div><h3>Seu clipe aparece aqui</h3><p>Pesquise uma música ou artista na barra acima.</p></div></div>
+    <p class="video-caption" id="videoCaption" role="status">Digite o nome de uma música ou cantor para procurar vídeos no YouTube.</p>
+  </section>
+
+  <section class="lyrics section" id="letra">
+    <div class="section-title"><h2>♫ &nbsp;Letra da Música</h2><button id="copyLyrics" class="copy" type="button">▣ &nbsp;Copiar Letra</button></div>
+    <div class="lyrics-box" id="lyricsBox"><strong>A letra da música aparecerá aqui</strong><p>Pesquise uma música acima. Para mostrar letras completas, o Letravox precisará de uma fonte licenciada ou autorização dos titulares dos direitos autorais.</p></div>
+  </section>
+</main>
+<footer class="player" id="rodape"><div class="disc">♫</div><div class="player-text"><strong>Ouça suas músicas favoritas</strong><small>Deixe a música tocar e aproveite!</small></div><div class="controls"><span class="player-hint">Escolha um vídeo acima para reproduzir</span></div></footer>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
